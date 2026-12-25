@@ -19,28 +19,28 @@
 class Samong < Formula
   desc "Local-first, Obsidian-compatible knowledge base with Thai full-text search"
   homepage "https://samong.dev"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/waanvar/samong/releases/download/v0.7.0/samong-v0.7.0-aarch64-macos.tar.gz"
-      sha256 "cbcefdd4d68afcc4c5283558e2e9a0edddffaa45347e39129bd36f09e44a6119"
+      url "https://github.com/waanvar/samong/releases/download/v0.8.0/samong-v0.8.0-aarch64-macos.tar.gz"
+      sha256 "1a6cbdc6713b6234278e0426a1dd9cfc3bd2576b889d3a45a064d37e8a7f5794"
     end
     on_intel do
-      url "https://github.com/waanvar/samong/releases/download/v0.7.0/samong-v0.7.0-x86_64-macos.tar.gz"
-      sha256 "e6ce2ed0bc75dfc92d0d1938b1c8aef1e3fe207eb5697d6c4e72160c2ee830a1"
+      url "https://github.com/waanvar/samong/releases/download/v0.8.0/samong-v0.8.0-x86_64-macos.tar.gz"
+      sha256 "5f54a09675286837f2509a35368d1000b3d6801b599e0adacaa3292eab5d90d4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/waanvar/samong/releases/download/v0.7.0/samong-v0.7.0-x86_64-linux.tar.gz"
-      sha256 "c00135b7845dec15449e8bdbd5a6d3ece5446031623f16717b003acbbc7bfc72"
+      url "https://github.com/waanvar/samong/releases/download/v0.8.0/samong-v0.8.0-x86_64-linux.tar.gz"
+      sha256 "d4a22f35fa888decce00a53a6144ceb9af6a43a6be82589ad600c882aad8ffce"
     end
     on_arm do
-      url "https://github.com/waanvar/samong/releases/download/v0.7.0/samong-v0.7.0-aarch64-linux.tar.gz"
-      sha256 "63a7f429feaa62499c70b4b0b21f0b0e560f4b018bba0c95edad24c9b8c65a09"
+      url "https://github.com/waanvar/samong/releases/download/v0.8.0/samong-v0.8.0-aarch64-linux.tar.gz"
+      sha256 "797080596d383d8127f571f6235dc107346d9e32d1062cebb02e930d11e81f0f"
     end
   end
 
